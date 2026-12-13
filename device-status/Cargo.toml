@@ -1,0 +1,10 @@
+[package]
+name = "device-status"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Battery/uptime telemetry domain logic: parsing, alerts, duty cycling, and sparkline rendering"
+keywords = ["battery", "telemetry", "uptime", "android", "termux"]
+categories = ["algorithms", "command-line-utilities"]

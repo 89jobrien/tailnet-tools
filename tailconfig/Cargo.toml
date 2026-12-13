@@ -1,0 +1,10 @@
+[package]
+name = "tailconfig"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Tiny key=value config and form parsing for tailnet tools"
+keywords = ["config", "key-value", "form", "urlencoding", "cli"]
+categories = ["command-line-utilities", "algorithms"]

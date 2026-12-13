@@ -1,0 +1,13 @@
+[package]
+name = "tailgeo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Location fixes, GPX/OwnTracks parsing, trip odometer, geofences, and slippy-tile math for tailnet tools"
+keywords = ["geo", "gps", "gpx", "owntracks", "tiles"]
+categories = ["algorithms", "science"]
+
+[dependencies]
+serde_json = "1"
