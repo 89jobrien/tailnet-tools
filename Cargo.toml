@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["tailgeo", "device-status", "tailconfig"]
+members = ["tailgeo", "tailtelemetry", "tailconfig"]
 
 [workspace.package]
 version = "0.1.0"

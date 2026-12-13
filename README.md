@@ -6,7 +6,7 @@ for tools that live on a tailnet — phones, Macs, and whatever comes next.
 | Crate           | What it provides                                                                                                                                                         |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `tailgeo`       | Location fixes, GPX + OwnTracks parsing, trip odometer, geofence transitions, driving detection, 100 ft dedupe, check-in rendering, slippy-tile math and static map HTML |
-| `device-status` | Battery readings, log-line formatting, threshold alerts, low-battery duty cycling, battery-log parsing, SVG sparkline, uptime parsing/formatting                         |
+| `tailtelemetry` | Battery readings, log-line formatting, threshold alerts, low-battery duty cycling, battery-log parsing, SVG sparkline, uptime parsing/formatting                         |
 | `tailconfig`    | Minimal `key=value` config parsing/lookup and URL form decoding for hand-rolled HTTP servers                                                                             |
 
 ## Examples
@@ -19,7 +19,7 @@ let (today_mi, total_mi) = trip_miles(&[fix], 1797000100);
 ```
 
 ```rust
-use device_status::{parse_battery_levels, render_battery_sparkline};
+use tailtelemetry::{parse_battery_levels, render_battery_sparkline};
 
 let levels = parse_battery_levels(&log_text);
 let svg = render_battery_sparkline(&levels, 640, 80);
